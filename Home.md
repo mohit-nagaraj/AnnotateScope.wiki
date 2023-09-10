@@ -83,6 +83,3 @@ AnnotateScope promotes collaborative learning:
 
 - **Real-time Updates**: Receive real-time notifications about collaborative activities.
 
----
-
-Thank you for choosing AnnotateScope for your interactive learning journey. If you have any further questions or need assistance, please don't hesitate to [contact us](#contact-us).
