@@ -1,3 +1,5 @@
+# AnnotateScope Documentation
+
 Welcome to the AnnotateScope documentation. This section provides detailed information on how to use the AnnotateScope platform for interactive learning and virtual microscopy.
 
 ## Table of Contents
